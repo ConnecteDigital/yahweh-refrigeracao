@@ -16,7 +16,7 @@ export const bairroFaqs = (b) => [
     a: 'Sim. Atendemos 24 horas, todos os dias, inclusive fins de semana e feriados.',
   },
   {
-    q: 'Quais marcas vocês consertam?',
+    q: 'Quais marcas de geladeira vocês consertam?',
     a: 'Trabalhamos com Electrolux, Brastemp, Consul, LG, Samsung, Midea, Philco, Panasonic e outras marcas.',
   },
   {
@@ -25,6 +25,6 @@ export const bairroFaqs = (b) => [
   },
   {
     q: 'Como faço para pedir um orçamento?',
-    a: 'Envie uma mensagem pelo WhatsApp contando o equipamento, a marca e o defeito. O técnico avalia o aparelho no local e passa o orçamento antes de iniciar o serviço.',
+    a: 'Envie uma mensagem pelo WhatsApp contando a marca, o modelo e o defeito da geladeira. O técnico avalia a geladeira no local e passa o orçamento antes de iniciar o serviço.',
   },
 ];

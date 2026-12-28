@@ -12,7 +12,7 @@ const heroImage = fotos.abrindoGeladeira.src;
 const absolute = (path) => (path.startsWith('http') ? path : `${SITE_URL}${path}`);
 
 const business = {
-  '@type': 'HVACBusiness',
+  '@type': 'LocalBusiness',
   '@id': `${SITE_URL}/#empresa`,
   name: BUSINESS_NAME,
   url: `${SITE_URL}/`,
@@ -62,8 +62,8 @@ export const getRoutes = () => [
 export const getSeo = (path) => {
   if (path === '/') {
     return {
-      title: 'Yahweh Refrigeração | Conserto de Geladeira, Máquina de Lavar e Ar Condicionado no RJ',
-      description: 'Assistência técnica de geladeira, máquina de lavar e ar condicionado no Rio de Janeiro. Atendimento domiciliar 24h, peças originais e garantia de 90 dias. Chame no WhatsApp.',
+      title: 'Yahweh Refrigeração | Conserto de Geladeira no Rio de Janeiro',
+      description: 'Conserto de geladeira no Rio de Janeiro: frost free, duplex, inverse e side by side. Atendimento domiciliar 24h, peças originais e garantia de 90 dias. Chame no WhatsApp.',
       path,
       jsonLd: [
         { '@context': 'https://schema.org', ...business },
@@ -81,7 +81,7 @@ export const getSeo = (path) => {
   if (path === '/areas-atendidas') {
     return {
       title: 'Áreas Atendidas no Rio de Janeiro | Yahweh Refrigeração',
-      description: 'Veja os bairros do Rio de Janeiro e Região Metropolitana onde a Yahweh Refrigeração faz assistência técnica domiciliar de geladeira, máquina de lavar e ar condicionado.',
+      description: 'Veja os bairros do Rio de Janeiro e Região Metropolitana onde a Yahweh Refrigeração faz conserto de geladeira em domicílio.',
       path,
       jsonLd: [breadcrumb([['Início', '/'], ['Áreas Atendidas', path]])],
     };
@@ -118,16 +118,16 @@ export const getSeo = (path) => {
   const bairro = bairroMatch && getBairro(bairroMatch[1]);
   if (bairro) {
     return {
-      title: `Conserto de Geladeira, Máquina de Lavar e Ar em ${bairro.nome} | Yahweh`,
-      description: `Assistência técnica em ${bairro.local}: conserto de geladeira, máquina de lavar e ar condicionado com atendimento domiciliar, peças originais e garantia de 90 dias.`,
+      title: `Conserto de Geladeira em ${bairro.nome} | Yahweh Refrigeração`,
+      description: `Conserto de geladeira em ${bairro.local}: frost free, duplex, inverse e side by side, com atendimento domiciliar, peças originais e garantia de 90 dias.`,
       path,
       jsonLd: [
         {
           '@context': 'https://schema.org',
           '@type': 'Service',
-          name: `Assistência técnica de eletrodomésticos em ${bairro.nome}`,
-          serviceType: 'Conserto de geladeira, máquina de lavar e ar condicionado',
-          provider: { '@id': `${SITE_URL}/#empresa`, '@type': 'HVACBusiness', name: BUSINESS_NAME, telephone: PHONE_E164 },
+          name: `Conserto de geladeira em ${bairro.nome}`,
+          serviceType: 'Conserto de geladeira',
+          provider: { '@id': `${SITE_URL}/#empresa`, '@type': 'LocalBusiness', name: BUSINESS_NAME, telephone: PHONE_E164 },
           areaServed: {
             '@type': 'Place',
             name: bairro.local,

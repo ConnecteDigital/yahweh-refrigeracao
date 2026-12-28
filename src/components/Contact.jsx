@@ -226,8 +226,6 @@ Mensagem: ${formData.message}`;
                 >
                   <option value="">Selecione o serviço</option>
                   <option value="Geladeira">Reparo de Geladeira</option>
-                  <option value="Máquina de Lavar">Reparo de Máquina de Lavar</option>
-                  <option value="Ar Condicionado">Reparo de Ar Condicionado</option>
                   <option value="Manutenção">Manutenção Preventiva</option>
                   <option value="Outro">Outro</option>
                 </select>

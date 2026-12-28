@@ -18,7 +18,7 @@ const Footer = () => {
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
               A Yahweh Refrigeração é especializada em assistência técnica de geladeiras, 
-              máquinas de lavar e ar condicionado. Oferecemos atendimento domiciliar 24 horas 
+              Oferecemos atendimento domiciliar 24 horas 
               em toda a região metropolitana com qualidade e agilidade.
             </p>
             <div className="flex space-x-4">

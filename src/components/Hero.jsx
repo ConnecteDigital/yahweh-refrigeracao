@@ -23,7 +23,7 @@ const Hero = () => {
             </h1>
             
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Assistência técnica especializada em geladeiras, máquinas de lavar e ar condicionado. 
+              Assistência técnica especializada em geladeiras de todos os modelos: frost free, duplex, inverse e side by side. 
               Atendimento domiciliar com qualidade e agilidade!
             </p>
 

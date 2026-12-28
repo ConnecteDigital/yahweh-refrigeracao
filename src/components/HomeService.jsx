@@ -11,7 +11,7 @@ const HomeService = () => {
     {
       icon: <Home className="w-8 h-8 text-blue-600" />,
       title: "Atendimento Domiciliar",
-      description: "Vamos até você! Não precisa se preocupar em transportar seu equipamento."
+      description: "Vamos até você! Não precisa se preocupar em transportar sua geladeira."
     },
     {
       icon: <Clock className="w-8 h-8 text-blue-600" />,
