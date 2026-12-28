@@ -1,6 +1,6 @@
 # Yahweh Refrigeração - Site Oficial
 
-Site oficial da Yahweh Refrigeração, assistência técnica especializada em geladeiras, máquinas de lavar e ar condicionado no Rio de Janeiro.
+Site oficial da Yahweh Refrigeração, assistência técnica especializada em conserto de geladeiras no Rio de Janeiro.
 
 ## 🚀 Tecnologias Utilizadas
 

@@ -1,6 +1,6 @@
 import React from 'react';
 import {
-  AirVent, ArrowRight, BadgeCheck, CheckCircle, MapPin, MessageCircle, Phone, Refrigerator, WashingMachine,
+  ArrowRight, BadgeCheck, CheckCircle, MapPin, MessageCircle, Phone, Refrigerator, Snowflake,
 } from 'lucide-react';
 import { bairrosVizinhos } from '../data/bairros';
 import { bairroFaqs } from '../data/bairroFaqs';
@@ -16,25 +16,26 @@ const variacao = (slug, opcoes, semente = 7) => {
 };
 
 const introducoes = [
-  (b) => `Sua geladeira parou de gelar, a máquina de lavar não centrifuga ou o ar condicionado está pingando? A Yahweh Refrigeração atende em ${b.nome} com técnicos especializados que vão até a sua casa ou empresa, fazem o diagnóstico no local e resolvem o problema com peças originais.`,
-  (b) => `Precisa de assistência técnica em ${b.nome}? A Yahweh Refrigeração faz conserto de geladeiras, máquinas de lavar e ar condicionado com atendimento domiciliar, sem que você precise transportar o equipamento.`,
-  (b) => `Quem mora ou trabalha em ${b.nome} conta com a Yahweh Refrigeração para manutenção e conserto de eletrodomésticos. Atendemos geladeiras, máquinas de lavar e ar condicionado de todas as marcas, com orçamento claro e garantia no serviço.`,
-  (b) => `Em ${b.nome}, a Yahweh Refrigeração oferece assistência técnica completa para geladeira, máquina de lavar e ar condicionado. A visita é agendada pelo WhatsApp e o técnico chega com as ferramentas e peças necessárias para resolver no mesmo atendimento sempre que possível.`,
-  (b) => `Técnico de geladeira, máquina de lavar ou ar condicionado em ${b.nome}: a Yahweh Refrigeração atende em domicílio, com diagnóstico no local, peças originais e garantia de 90 dias em todos os serviços.`,
-  (b) => `Eletrodoméstico com defeito em ${b.nome}? Fale com a Yahweh Refrigeração. Fazemos conserto e manutenção de geladeiras, lavadoras e ar condicionado na sua casa, com agendamento rápido pelo WhatsApp.`,
+  (b) => `Sua geladeira parou de gelar, está fazendo barulho ou vazando água? A Yahweh Refrigeração atende em ${b.nome} com técnicos especializados que vão até a sua casa ou empresa, fazem o diagnóstico no local e resolvem o problema com peças originais.`,
+  (b) => `Precisa de conserto de geladeira em ${b.nome}? A Yahweh Refrigeração atende em domicílio, sem que você precise transportar a geladeira, e trabalha com modelos frost free, duplex, inverse e side by side.`,
+  (b) => `Quem mora ou trabalha em ${b.nome} conta com a Yahweh Refrigeração para manutenção e conserto de geladeiras de todas as marcas, com orçamento claro e garantia no serviço.`,
+  (b) => `Em ${b.nome}, a Yahweh Refrigeração oferece assistência técnica completa para geladeiras. A visita é agendada pelo WhatsApp e o técnico chega com as ferramentas e peças necessárias para resolver no mesmo atendimento sempre que possível.`,
+  (b) => `Técnico de geladeira em ${b.nome}: a Yahweh Refrigeração atende em domicílio, com diagnóstico no local, peças originais e garantia de 90 dias em todos os serviços.`,
+  (b) => `Geladeira com defeito em ${b.nome}? Fale com a Yahweh Refrigeração. Fazemos conserto e manutenção de geladeiras na sua casa, com agendamento rápido pelo WhatsApp.`,
 ];
 
 const complementos = [
   (b) => `Atendemos ${b.nome} e os bairros vizinhos todos os dias, inclusive fins de semana e feriados. Conte o defeito pelo WhatsApp e já combinamos o melhor horário para a visita.`,
-  (b) => `Nossa equipe circula diariamente por ${b.nome} e arredores, o que agiliza o atendimento. Envie a marca, o modelo e o defeito do aparelho pelo WhatsApp para receber orientação e agendar.`,
-  (b) => `Em ${b.nome}, o atendimento é feito no seu endereço: avaliamos o aparelho, explicamos o defeito e só executamos o serviço depois da sua aprovação do orçamento.`,
+  (b) => `Nossa equipe circula diariamente por ${b.nome} e arredores, o que agiliza o atendimento. Envie a marca, o modelo e o defeito da geladeira pelo WhatsApp para receber orientação e agendar.`,
+  (b) => `Em ${b.nome}, o atendimento é feito no seu endereço: avaliamos a geladeira, explicamos o defeito e só executamos o serviço depois da sua aprovação do orçamento.`,
 ];
 
-// Atalhos do topo: cada um abre o WhatsApp com a mensagem já pronta.
+// Atalhos do topo, por tipo de geladeira: cada um abre o WhatsApp com a
+// mensagem já pronta.
 const aparelhos = [
-  { icon: Refrigerator, nome: 'Geladeira', mensagem: 'minha geladeira' },
-  { icon: WashingMachine, nome: 'Máquina de lavar', mensagem: 'minha máquina de lavar' },
-  { icon: AirVent, nome: 'Ar condicionado', mensagem: 'meu ar condicionado' },
+  { icon: Refrigerator, nome: 'Frost free', mensagem: 'minha geladeira frost free' },
+  { icon: Snowflake, nome: 'Duplex ou inverse', mensagem: 'minha geladeira duplex/inverse' },
+  { icon: Refrigerator, nome: 'Side by side', mensagem: 'minha geladeira side by side' },
 ];
 
 const garantias = ['Atendimento em casa', 'Garantia de 90 dias', 'Peças originais', 'Todos os dias, 24h'];
@@ -43,33 +44,33 @@ const servicos = (b) => [
   {
     foto: fotos.geladeiraSideBySide,
     title: `Conserto de geladeira em ${b.nome}`,
-    text: 'Frost free, duplex, inverter e side by side.',
-    itens: ['Troca de termostato e sensores', 'Recarga de gás', 'Troca de borracha de vedação', 'Reparo de placa eletrônica'],
+    text: 'Frost free, duplex, inverse, inverter e side by side.',
+    itens: ['Troca de termostato e sensores', 'Reparo de placa eletrônica', 'Troca de borracha de vedação', 'Conserto de dispenser de água'],
   },
   {
-    foto: fotos.multimetroMaquinaDeLavar,
-    title: `Conserto de máquina de lavar em ${b.nome}`,
-    text: 'Lavadoras e lava e seca de todas as marcas.',
-    itens: ['Troca de bomba de drenagem', 'Reparo de motor e câmbio', 'Troca de válvula de entrada', 'Ajuste de suspensão'],
+    foto: fotos.multimetroMidea,
+    title: `Geladeira que não gela em ${b.nome}`,
+    text: 'Diagnóstico completo do sistema de refrigeração.',
+    itens: ['Recarga de gás', 'Localização e conserto de vazamentos', 'Troca de compressor', 'Troca de filtro secador'],
   },
   {
-    foto: fotos.arCondicionado,
-    title: `Ar condicionado em ${b.nome}`,
-    text: 'Split, inverter e janela.',
-    itens: ['Instalação profissional', 'Higienização completa', 'Recarga de gás', 'Manutenção preventiva'],
+    foto: fotos.diagnosticoGeladeira,
+    title: `Manutenção de geladeira em ${b.nome}`,
+    text: 'Prevenção para a geladeira durar mais e gastar menos energia.',
+    itens: ['Limpeza do condensador', 'Verificação da vedação', 'Regulagem de temperatura', 'Teste elétrico completo'],
   },
 ];
 
 const defeitos = [
-  { titulo: 'Geladeira', itens: ['Não gela ou gela pouco', 'Freezer gela e a geladeira não', 'Barulho alto ou estalos', 'Gelo acumulado no fundo', 'Vazamento de água', 'Não liga ou desliga sozinha'] },
-  { titulo: 'Máquina de lavar', itens: ['Não liga', 'Não enche de água', 'Não centrifuga', 'Não esvazia a água', 'Vaza por baixo', 'Faz barulho ou balança muito'] },
-  { titulo: 'Ar condicionado', itens: ['Não gela', 'Pingando água dentro de casa', 'Cheiro ruim ao ligar', 'Barulho na unidade externa', 'Desliga sozinho', 'Luz piscando ou código de erro'] },
+  { titulo: 'Refrigeração', itens: ['Não gela ou gela pouco', 'Freezer gela e a geladeira não', 'Gelo acumulado no fundo', 'Alimentos estragando rápido'] },
+  { titulo: 'Barulho e vazamento', itens: ['Barulho alto ou estalos', 'Motor ligando e desligando toda hora', 'Água vazando no chão', 'Água acumulada embaixo da gaveta'] },
+  { titulo: 'Elétrica e painel', itens: ['Não liga', 'Desliga sozinha', 'Painel apagado ou com código de erro', 'Luz interna não acende'] },
 ];
 
 const passos = (b) => [
-  { titulo: 'Chame no WhatsApp', texto: `Conte o aparelho, a marca e o defeito, e informe que está em ${b.nome}.` },
+  { titulo: 'Chame no WhatsApp', texto: `Conte a marca, o modelo e o defeito da geladeira, e informe que está em ${b.nome}.` },
   { titulo: 'Agende a visita', texto: 'Combinamos o melhor dia e horário, inclusive fins de semana.' },
-  { titulo: 'Diagnóstico no local', texto: 'O técnico avalia o aparelho e passa o orçamento antes de começar.' },
+  { titulo: 'Diagnóstico no local', texto: 'O técnico avalia a geladeira e passa o orçamento antes de começar.' },
   { titulo: 'Conserto com garantia', texto: 'Peças originais e garantia de 90 dias no serviço.' },
 ];
 
@@ -77,11 +78,11 @@ const marcas = ['Electrolux', 'Brastemp', 'Consul', 'LG', 'Samsung', 'Midea', 'P
 
 const BairroPage = ({ bairro }) => {
   const vizinhos = bairrosVizinhos(bairro);
-  const whatsappGeral = waLink(`Olá! Estou em ${bairro.nome} e preciso de assistência técnica.`);
+  const whatsappGeral = waLink(`Olá! Estou em ${bairro.nome} e preciso de conserto de geladeira.`);
 
   return (
     <main className="pt-16 lg:pt-[72px]">
-      {/* Topo: título curto, centralizado, e atalho direto por aparelho */}
+      {/* Topo: título curto, centralizado, e atalho direto por tipo de geladeira */}
       <section className="bg-gradient-to-b from-ice to-white pt-10 pb-14 md:pt-14 md:pb-20">
         <div className="site-container text-center">
           <nav aria-label="Navegação estrutural" className="text-sm text-slate-500">
@@ -98,14 +99,14 @@ const BairroPage = ({ bairro }) => {
           </p>
 
           <h1 className="mx-auto mt-5 max-w-3xl text-4xl font-extrabold leading-[1.1] tracking-tight text-ink md:text-5xl lg:text-6xl">
-            Assistência técnica em <span className="text-brand">{bairro.nome}</span>
+            Conserto de geladeira em <span className="text-brand">{bairro.nome}</span>
           </h1>
 
           <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600 md:text-xl">
-            Conserto de geladeira, máquina de lavar e ar condicionado na sua casa, com garantia de 90 dias.
+            Técnico de geladeira na sua casa, com peças originais e garantia de 90 dias.
           </p>
 
-          <p className="mt-10 text-sm font-bold uppercase tracking-wider text-slate-500">O que precisa de conserto?</p>
+          <p className="mt-10 text-sm font-bold uppercase tracking-wider text-slate-500">Qual é a sua geladeira?</p>
           <ul className="mx-auto mt-4 grid max-w-3xl gap-3 sm:grid-cols-3">
             {aparelhos.map((aparelho) => {
               const Icon = aparelho.icon;
@@ -188,7 +189,7 @@ const BairroPage = ({ bairro }) => {
       <section className="bg-ice py-16 md:py-20">
         <div className="site-container grid gap-10 lg:grid-cols-2 lg:gap-16">
           <div>
-            <SectionHeading align="left" eyebrow="Atendimento local" title={`Técnico em ${bairro.nome}`} />
+            <SectionHeading align="left" eyebrow="Atendimento local" title={`Técnico de geladeira em ${bairro.nome}`} />
             <div className="mt-6 space-y-4 text-lg leading-relaxed text-slate-700">
               <p>{variacao(bairro.slug, introducoes)(bairro)}</p>
               <p>{variacao(bairro.slug, complementos, 13)(bairro)}</p>
@@ -219,12 +220,12 @@ const BairroPage = ({ bairro }) => {
           <SectionHeading
             eyebrow="Defeitos comuns"
             title={`Problemas que resolvemos em ${bairro.nome}`}
-            subtitle="Se o seu aparelho tem algum destes sinais, chame um técnico antes que o defeito piore."
+            subtitle="Se a sua geladeira tem algum destes sinais, chame um técnico antes que o defeito piore."
           />
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {defeitos.map((grupo) => (
               <div key={grupo.titulo} className="rounded-2xl border border-slate-200 p-6">
-                <h3 className="text-lg font-bold text-ink">{grupo.titulo} com defeito</h3>
+                <h3 className="text-lg font-bold text-ink">{grupo.titulo}</h3>
                 <ul className="mt-4 space-y-2.5">
                   {grupo.itens.map((item) => (
                     <li key={item} className="flex items-center gap-2 text-slate-700">

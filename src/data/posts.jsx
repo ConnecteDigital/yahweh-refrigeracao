@@ -31,76 +31,8 @@ export const posts = [
         <p>Se sua geladeira não é frost-free, faça o degelo quando a camada de gelo atingir 5mm de espessura.</p>
       </div>
     )
-  },
-  {
-    id: 2,
-    title: "Problemas Mais Comuns em Máquinas de Lavar e Como Resolvê-los",
-    excerpt: "Conheça os principais problemas que podem afetar sua máquina de lavar e aprenda quando é hora de chamar um técnico especializado.",
-    date: "8 de Janeiro, 2024",
-    isoDate: "2024-01-08",
-    readTime: "7 min de leitura",
-    category: "Diagnóstico",
-    foto: fotos.multimetroMaquinaDeLavar,
-    slug: "problemas-maquina-lavar",
-    content: (
-      <div>
-        <p>As máquinas de lavar são equipamentos complexos que podem apresentar diversos problemas. Vamos abordar os mais comuns:</p>
-
-        <h3>1. Máquina Não Liga</h3>
-        <p>Verifique se está conectada à energia, se a tomada funciona e se não há problemas no cabo. Também verifique se a porta está bem fechada.</p>
-
-        <h3>2. Não Enche de Água</h3>
-        <p>Pode ser problema na válvula de entrada, filtro entupido ou falta de pressão na rede. Verifique se as torneiras estão abertas.</p>
-
-        <h3>3. Não Centrifuga</h3>
-        <p>Geralmente causado por sobrecarga, roupas desbalanceadas ou problemas no motor. Redistribua as roupas e tente novamente.</p>
-
-        <h3>4. Vazamentos</h3>
-        <p>Podem ocorrer por mangueiras soltas, vedações danificadas ou excesso de sabão. Verifique todas as conexões.</p>
-
-        <h3>5. Ruídos Excessivos</h3>
-        <p>Objetos nos bolsos, máquina desnivelada ou rolamentos desgastados podem causar ruídos. Sempre esvazie os bolsos antes de lavar.</p>
-
-        <p><strong>Quando chamar um técnico:</strong> Se os problemas persistirem após verificações básicas, é hora de chamar um profissional.</p>
-      </div>
-    )
-  },
-  {
-    id: 3,
-    title: "Como Economizar Energia com seu Ar Condicionado",
-    excerpt: "Aprenda técnicas eficazes para reduzir o consumo de energia do seu ar condicionado sem abrir mão do conforto térmico.",
-    date: "2 de Janeiro, 2024",
-    isoDate: "2024-01-02",
-    readTime: "6 min de leitura",
-    category: "Economia",
-    slug: "economizar-energia-ar-condicionado",
-    foto: fotos.arCondicionado,
-    content: (
-      <div>
-        <p>O ar condicionado pode representar até 40% da conta de energia. Veja como economizar sem perder o conforto:</p>
-
-        <h3>1. Temperatura Ideal</h3>
-        <p>Mantenha entre 23°C e 25°C. Cada grau a menos aumenta o consumo em 8%. Use ventiladores para melhorar a sensação térmica.</p>
-
-        <h3>2. Limpeza Regular</h3>
-        <p>Filtros sujos reduzem a eficiência em até 15%. Limpe mensalmente e troque quando necessário.</p>
-
-        <h3>3. Vedação do Ambiente</h3>
-        <p>Mantenha portas e janelas fechadas. Frestas permitem entrada de ar quente, forçando o equipamento.</p>
-
-        <h3>4. Uso do Timer</h3>
-        <p>Programme para desligar durante a madrugada ou quando não houver ninguém no ambiente.</p>
-
-        <h3>5. Manutenção Preventiva</h3>
-        <p>Faça limpeza profissional anualmente. Equipamentos bem mantidos consomem menos energia e duram mais.</p>
-
-        <h3>6. Isolamento Térmico</h3>
-        <p>Use cortinas blackout e evite equipamentos que geram calor no mesmo ambiente.</p>
-
-        <p><strong>Dica extra:</strong> Ar condicionado inverter pode economizar até 40% de energia comparado aos modelos convencionais.</p>
-      </div>
-    )
   }
+
 ];
 
 export const getPost = (slug) => posts.find((post) => post.slug === slug);

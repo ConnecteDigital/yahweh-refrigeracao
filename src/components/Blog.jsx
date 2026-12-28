@@ -15,7 +15,7 @@ const Blog = () => {
             Dicas e Novidades
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Descubra dicas importantes para manter seus eletrodomésticos funcionando por muito mais tempo 
+            Descubra dicas importantes para manter sua geladeira funcionando por muito mais tempo 
             e economizar energia no dia a dia.
           </p>
         </div>
@@ -78,7 +78,7 @@ const Blog = () => {
           </h3>
           <p className="text-xl mb-8 opacity-90">
             Nossos técnicos especializados estão prontos para resolver qualquer problema 
-            com seus eletrodomésticos. Atendimento 24 horas!
+            com a sua geladeira. Atendimento 24 horas!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 

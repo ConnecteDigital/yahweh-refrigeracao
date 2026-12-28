@@ -4,5 +4,17 @@
   "installCommand": "pnpm install",
   "framework": "vite",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blog/problemas-maquina-lavar",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/economizar-energia-ar-condicionado",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
 }

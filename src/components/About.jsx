@@ -64,8 +64,8 @@ const About = () => {
               </h3>
               <p className="text-gray-600 mb-6 leading-relaxed">
                 A Yahweh Refrigeração nasceu da paixão pela refrigeração e do compromisso com a qualidade. 
-                Há mais de 10 anos, oferecemos serviços especializados em geladeiras, máquinas de lavar e 
-                ar condicionado, atendendo com excelência e profissionalismo.
+                Há mais de 10 anos, oferecemos serviços especializados em conserto e manutenção de
+                geladeiras, atendendo com excelência e profissionalismo.
               </p>
               
               <p className="text-gray-600 mb-6 leading-relaxed">

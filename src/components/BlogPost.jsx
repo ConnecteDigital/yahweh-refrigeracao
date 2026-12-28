@@ -68,7 +68,7 @@ const BlogPost = ({ post }) => {
           </h3>
           <p className="text-lg mb-6 opacity-90">
             Nossos técnicos especializados estão prontos para resolver qualquer problema 
-            com seus eletrodomésticos. Atendimento 24 horas!
+            com a sua geladeira. Atendimento 24 horas!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 

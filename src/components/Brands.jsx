@@ -21,7 +21,7 @@ const Brands = () => {
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Nossos técnicos são especializados em todas as principais marcas do mercado, 
-            garantindo um serviço de qualidade para o seu equipamento.
+            garantindo um serviço de qualidade para a sua geladeira.
           </p>
         </div>
 
@@ -49,7 +49,7 @@ const Brands = () => {
             <h3 className="font-semibold text-gray-900 mb-2">Garantia de Qualidade</h3>
             <p className="text-gray-600">
               Trabalhamos apenas com peças originais e oferecemos garantia de 90 dias 
-              em todos os serviços realizados, independente da marca do seu equipamento.
+              em todos os serviços realizados, independente da marca da sua geladeira.
             </p>
           </div>
         </div>
